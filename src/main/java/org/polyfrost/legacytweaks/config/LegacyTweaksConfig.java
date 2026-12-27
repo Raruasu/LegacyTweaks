@@ -14,27 +14,27 @@ public class LegacyTweaksConfig extends Config {
 
     //#if MC == 1.8.9
     @Switch(
-            title = "Left Hand in First Person",
-            description = "Render the first-person hand on the left of the screen."
+            title = "legacytweaks.config.left-hand-in-first-person",
+            description = "legacytweaks.config.left-hand-in-first-person.description"
     )
     public boolean leftHandInFirstPerson = false;
     //#endif
 
     @Switch(
-            title = "Natural Capes",
-            description = "Changes some physics in capes to fix rotation bugs and look more natural."
+            title = "legacytweaks.config.natural-capes",
+            description = "legacytweaks.config.natural-capes.description"
     )
     public boolean naturalCapes = false;
 
     @Switch(
-            title = "Clean Projectiles",
-            description = "Show projectiles 2 ticks after they're shot to stop them from obstructing your view."
+            title = "legacytweaks.config.clean-projectiles",
+            description = "legacytweaks.config.clean-projectiles.description"
     )
     public boolean cleanProjectiles;
 
     @Slider(
-            title = "Distortion Effects (%)",
-            description = "Changes the distortion effects (e.g. Nausea and nether portal distortion).",
+            title = "legacytweaks.config.distortion-effect",
+            description = "legacytweaks.config.distortion-effect.description",
             min = 0, max = 100
     )
     public int distortionEffect = 100;
