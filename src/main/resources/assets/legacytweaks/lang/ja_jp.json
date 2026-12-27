@@ -1,0 +1,10 @@
+{
+  "legacytweaks.config.left-hand-in-first-person": "一人称で左手を表示",
+  "legacytweaks.config.left-hand-in-first-person.description": "一人称視点の手を画面の左側に描画します。",
+  "legacytweaks.config.natural-capes": "自然なマント",
+  "legacytweaks.config.natural-capes.description": "マントの物理演算を一部変更し、回転の不具合を直して自然な見た目にします。",
+  "legacytweaks.config.clean-projectiles": "投射物をすっきり表示",
+  "legacytweaks.config.clean-projectiles.description": "投射物を発射から2tick後から表示し、視界を遮らないようにします。",
+  "legacytweaks.config.distortion-effect": "画面の歪み効果 (%)",
+  "legacytweaks.config.distortion-effect.description": "画面の歪み効果（吐き気やネザーポータルの歪みなど）を変更します。"
+}

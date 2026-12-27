@@ -1,0 +1,10 @@
+{
+  "legacytweaks.config.left-hand-in-first-person": "Left Hand in First Person",
+  "legacytweaks.config.left-hand-in-first-person.description": "Render the first-person hand on the left of the screen.",
+  "legacytweaks.config.natural-capes": "Natural Capes",
+  "legacytweaks.config.natural-capes.description": "Changes some physics in capes to fix rotation bugs and look more natural.",
+  "legacytweaks.config.clean-projectiles": "Clean Projectiles",
+  "legacytweaks.config.clean-projectiles.description": "Show projectiles 2 ticks after they're shot to stop them from obstructing your view.",
+  "legacytweaks.config.distortion-effect": "Distortion Effects (%)",
+  "legacytweaks.config.distortion-effect.description": "Changes the distortion effects (e.g. Nausea and nether portal distortion)."
+}
